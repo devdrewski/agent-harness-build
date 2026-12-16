@@ -1,0 +1,9 @@
+# Core (from the tutorial: openai, mcp, pydantic)
+openai>=1.40.0
+mcp>=1.2.0
+pydantic>=2.0
+python-dotenv>=1.0.0
+
+# Ready-made MCP servers used in v3 and the full harness (run with `python -m ...`, no uv needed)
+mcp-server-time
+mcp-server-fetch
