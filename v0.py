@@ -32,10 +32,10 @@ def main() -> None:
         if not user_input:
             continue
         try:
-            print(f"\n🤖 {chat(user_input)}\n")
+            print(f"\n {chat(user_input)}\n")
         except Exception as exc:
             messages.pop()                      # drop the message that failed
-            print(f"\n⚠️  {explain_error(exc)}\n")
+            print(f"\n  {explain_error(exc)}\n")
 
 
 if __name__ == "__main__":
