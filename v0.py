@@ -34,7 +34,7 @@ def main() -> None:
         try:
             print(f"\n {chat(user_input)}\n")
         except Exception as exc:
-            messages.pop()                      # drop the message that failed
+            messages.pop()
             print(f"\n  {explain_error(exc)}\n")
 
 
