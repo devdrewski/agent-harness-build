@@ -3,7 +3,6 @@ from config import clean, default_model, explain_error, get_client
 client = get_client()
 MODEL = default_model()
 
-# The message list IS the conversation. Roles: system, user, assistant (and tool, from v1 on).
 messages = [{"role": "system", "content": "You are a helpful personal assistant."}]
 
 
