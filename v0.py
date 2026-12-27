@@ -1,10 +1,3 @@
-"""v0: Talking to the LLM (the 'brain').
-
-An LLM only predicts text: text in, text out. This script sends your message to a
-model and prints the reply. No tools yet.
-
-Run:  python v0.py        (type q to quit)
-"""
 from config import clean, default_model, explain_error, get_client
 
 client = get_client()
